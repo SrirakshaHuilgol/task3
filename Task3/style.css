@@ -1,0 +1,88 @@
+
+/* General */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  max-width: 1000px;
+  width: 100%;
+}
+h1, h2 {
+  text-align: center;
+  color: #333;
+}
+section {
+  margin: 30px 0;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Responsive Design Demo */
+.grid-box {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+.item {
+  background: #0077cc;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* Media Queries */
+@media (max-width: 992px) {
+  .grid-box {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .grid-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Quiz */
+#quiz {
+  text-align: center;
+}
+#options button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #0077cc;
+  color: white;
+  cursor: pointer;
+}
+#options button:hover {
+  background: #005fa3;
+}
+
+/* API Fetch */
+.api-box button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.api-box button:hover {
+  background: #218838;
+}
